@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:49:45.756Z",
+  "generatedAt": "2026-12-28T01:11:02.769Z",
   "source": "aviationweather.gov",
   "stations": {
     "KABE": {
@@ -7,8 +7,8 @@
       "observedAt": "2026-12-27T15:51:00.000Z"
     },
     "SABE": {
-      "raw": "METAR SABE 271900Z COR 05007KT 020V090 CAVOK 25/11 Q1017 NOSIG",
-      "observedAt": "2026-12-27T19:00:00.000Z"
+      "raw": "METAR SABE 280100Z 08010KT CAVOK 23/13 Q1017 NOSIG",
+      "observedAt": "2026-12-28T01:00:00.000Z"
     }
   }
 }
