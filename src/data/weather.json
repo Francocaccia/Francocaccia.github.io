@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-28T11:37:44.593Z",
+  "generatedAt": "2026-12-28T22:31:28.492Z",
   "source": "aviationweather.gov",
   "stations": {
     "KABE": {
-      "raw": "METAR KABE 271551Z 00000KT 10SM BKN110 02/M02 A3034 RMK AO2 SLP280 T00171017 $",
-      "observedAt": "2026-12-27T15:51:00.000Z"
+      "raw": "METAR KABE 282151Z 01019G27KT 10SM -RA OVC030 07/03 A2952 RMK AO2 PK WND 01034/2102 SLP999 P0000 T00670033 $",
+      "observedAt": "2026-12-28T21:51:00.000Z"
     },
     "SABE": {
-      "raw": "METAR SABE 281100Z 03011KT 9999 FEW015 21/17 Q1016 NOSIG",
-      "observedAt": "2026-12-28T11:00:00.000Z"
+      "raw": "METAR SABE 282200Z 34008KT 9999 FEW048 28/16 Q1009 NOSIG",
+      "observedAt": "2026-12-28T22:00:00.000Z"
     }
   }
 }
